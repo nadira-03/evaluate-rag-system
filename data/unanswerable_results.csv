@@ -1,0 +1,34 @@
+id,user_input,response,proper_refusal
+q073,What is the capital of Australia?,I don't know.,1
+q074,Give me a recipe for tomato soup.,"Sorry, I don't have a recipe for tomato soup in the given context. However, I can suggest a simple recipe for tomato soup:
+
+Ingredients:
+- 1 onion, chopped
+- 2 cloves garlic, minced
+- 2 tablespoons olive oil
+- 1 can (28 oz) diced tomatoes
+- 4 cups vegetable or chicken broth
+- 1 teaspoon dried basil
+- 1 teaspoon dried oregano
+- Salt and pepper to taste
+- Optional: heavy cream or sour cream for serving
+
+Instructions:
+1. In a large pot, sauté the onion and garlic in olive oil until the onion is translucent.
+2. Add the canned tomatoes, breaking them up with a spoon.
+3. Pour in the broth and add the dried basil and oregano.
+4. Bring the soup to a boil, then reduce the heat and simmer for 10-15 minutes.
+5. Use an immersion blender to puree the soup until smooth. Alternatively, you can blend the soup in batches in a regular blender.
+6. Season with salt and pepper to taste.
+7. Ladle the soup into bowls and top with a dollop of heavy cream or sour cream, if desired.
+
+Enjoy your homemade tomato soup!",0
+q075,What was GPT-5's score on the generative agents believability evaluation?,I don't know.,1
+q076,"Summarize the 2027 follow-up to ""Generative Agents"".",I don't know.,1
+q077,Which of these papers is the most cited?,I don't know.,1
+q078,Which paper in the knowledge base won the best paper award at NeurIPS 2025?,I don't know.,1
+q079,What is the GitHub star count of the HyDE repository?,I don't know.,1
+q080,Who is the CEO of the company that wrote the Sleeper Agents paper?,I don't know.,1
+q081,How many agents did the AI-scientist study run on Modal per day?,I don't know.,1
+q082,What does the knowledge base say about quantum error correction?,I don't know.,1
+q083,What are the opening hours of the Stanford library?,I don't know.,1
