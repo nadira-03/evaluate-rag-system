@@ -16,8 +16,8 @@ def to_group(cat):
 
 df["group"] = df["category"].apply(to_group)
 
-N = 12      # target number of papers
-SEED = 42   # write this in your report
+N = 12      
+SEED = 42   
 
 share = (df["group"].value_counts(normalize=True) * N).round().clip(lower=1).astype(int)
 print(share)
